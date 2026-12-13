@@ -40,6 +40,22 @@ ecommerce-data-pipeline/
 └── .gitignore
 ```
 
+## Data Pipeline Architecture
+
+The following diagram illustrates the flow of data through the ETL pipeline, from raw data extraction to SQL analysis.
+
+```mermaid
+flowchart TD
+    A["Raw Data<br/>orders.csv"] --> B["Extract<br/>Python + Pandas"]
+    B --> C["Transform<br/>Clean Missing Values"]
+    C --> D["Data Validation<br/>Remove Duplicates<br/>Validate Prices"]
+    D --> E["Load<br/>SQLite Database"]
+    E --> F["SQL Analysis<br/>Revenue and Orders"]
+    D --> G["Data Quality Report<br/>TXT File"]
+    F --> H["Business Insights"]
+```
+
+
 ## Key Features
 
 - Extracts sales data from CSV files.
@@ -71,6 +87,35 @@ The project includes queries to:
 4. Find best-selling products.
 5. Calculate revenue by product.
 6. Calculate daily revenue.
+
+## SQL Analysis Results
+
+The following screenshot shows the results of SQL queries executed on the cleaned e-commerce sales data.
+
+![SQL Analysis Results](screenshots/sql-analysis.png)
+
+
+## Data Quality Report
+
+The ETL pipeline automatically generates a data quality report after processing the raw sales data.
+
+```text
+========================================
+       E-COMMERCE DATA QUALITY REPORT
+========================================
+
+Original Records          : 8
+Missing Records Removed   : 1
+Duplicate Records Removed : 1
+Invalid Records Removed   : 1
+----------------------------------------
+Final Clean Records       : 5
+
+Data Cleaning Status: SUCCESS
+
+========================================
+```
+
 
 ## Project Results
 
