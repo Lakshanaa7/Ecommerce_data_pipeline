@@ -1,0 +1,15 @@
+
+========================================
+       E-COMMERCE DATA QUALITY REPORT
+========================================
+
+Original Records          : 8
+Missing Records Removed   : 1
+Duplicate Records Removed : 1
+Invalid Records Removed   : 1
+----------------------------------------
+Final Clean Records       : 5
+
+Data Cleaning Status: SUCCESS
+
+========================================

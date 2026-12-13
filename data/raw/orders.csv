@@ -1,0 +1,10 @@
+
+order_id,order_date,customer_name,product,quantity,unit_price
+1001,2026-12-01,Alice,Laptop,1,55000
+1002,2026-12-02,Bob,Mouse,2,500
+1003,2026-12-03,,Keyboard,1,1200
+1004,2026-12-04,Charlie,Monitor,1,12000
+1002,2026-12-02,Bob,Mouse,2,500
+1005,2026-12-05,Diana,USB Cable,3,250
+1006,2026-12-06,Evan,Headphones,1,-1500
+1007,2026-12-07,Fatima,Laptop,1,55000
